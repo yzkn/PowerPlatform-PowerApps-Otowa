@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_oto_town" />
+  <EntityRelationship Name="lk_oto_town_createdby" />
+  <EntityRelationship Name="lk_oto_town_modifiedby" />
+  <EntityRelationship Name="owner_oto_town" />
+  <EntityRelationship Name="team_oto_town" />
+  <EntityRelationship Name="user_oto_town" />
+</EntityRelationships>
